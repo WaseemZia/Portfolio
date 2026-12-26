@@ -48,7 +48,7 @@ export function Collection() {
         </h2>
         <Reveal delay={0.1}>
           <p className="mx-auto mt-4 max-w-md text-[0.85rem] leading-relaxed text-fg-muted">
-            Enterprise modernization, performance work and a full-stack build.
+            A live product, enterprise modernization, performance work and a full-stack build.
             <br className="hidden sm:block" /> Each one opens as a full case study.
           </p>
         </Reveal>

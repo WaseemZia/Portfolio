@@ -87,6 +87,58 @@ export const projects: Project[] = [
     links: {},
   },
   {
+    slug: "softoreview",
+    name: "SoftoReview — Business Software Reviews",
+    display: ["SoftoReview", "Platform."],
+    tagline: "A live review and comparison platform for business software, where no vendor can pay to rank higher.",
+    category: "Web Platform · Client project",
+    context: "Client project",
+    year: "2026",
+    accent: "violet",
+    mockup: "dashboard",
+    summary:
+      "SoftoReview helps teams compare business software using reviews from people who use it at work. Buyers browse categories, check ratings and prices, and read buying guides; vendors list their software for free and manage it from a dashboard.",
+    problem:
+      "Software review sites often let vendors pay for better placement, which makes rankings hard to trust. A fair alternative has to serve two audiences — buyers and vendors — load quickly on every category and product page, and be easy for search engines and AI assistants to read.",
+    solution:
+      "A Next.js App Router front end on Vercel talks to a .NET 10 Web API, which holds the business logic and stores listings, reviews and vendor data in PostgreSQL. Category, product and guide pages are pre-rendered and served from the edge cache, then refreshed in the background so content stays current without slowing pages down. Public pages, the vendor dashboard and the admin area are kept separate. Vendors can go live straight away by adding an embeddable widget to their own site, or ask for a manual review instead. Structured data and a sitemap describe every page to search engines.",
+    features: [
+      "Software directory with 41 category and sub-category pages across eight groups",
+      "Product pages with ratings, pricing and reviews",
+      "Review submission for people who use the software at work",
+      "Free vendor listings with a self-serve dashboard",
+      "Embeddable review widget for vendor websites",
+      "Buying guides that help teams choose between tools",
+      "Site search, sitemap and schema.org structured data",
+    ],
+    responsibilities: [
+      "Designed the system architecture: Next.js front end, .NET 10 Web API and PostgreSQL",
+      "Built the backend API with .NET 10 and the front end with Next.js and React",
+      "Modelled listings, reviews, categories and vendor accounts in PostgreSQL",
+      "Deployed the front end on Vercel",
+      "Planned the caching approach so pages stay fast as the catalog grows",
+      "Designed the buyer, vendor and admin areas with separate access",
+      "Set up search-engine optimization: metadata, structured data, sitemap and crawler rules",
+    ],
+    highlights: [
+      {
+        title: "Separate front end and API",
+        body: "Next.js handles pages and SEO while a .NET 10 Web API owns the business rules and PostgreSQL data, so each side can change and scale on its own.",
+      },
+      {
+        title: "Pre-rendered and cached",
+        body: "Pages are generated ahead of time and served from Vercel's edge cache, then refreshed in the background, so visitors get fast pages without the content going stale.",
+      },
+      {
+        title: "Built to be found",
+        body: "Schema.org data, a search action, a full sitemap and explicit crawler rules make every page easy for search engines and AI assistants to read.",
+      },
+    ],
+    tags: ["Solution architecture", ".NET 10 & Next.js", "PostgreSQL"],
+    stack: [".NET 10", "ASP.NET Core", "Web API", "C#", "PostgreSQL", "Next.js", "React", "Vercel", "Schema.org"],
+    links: { live: "https://softoreview.com/" },
+  },
+  {
     slug: "unified-operations-application",
     name: "Unified Operations Application",
     display: ["Unified", "Operations."],
